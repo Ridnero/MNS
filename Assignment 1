@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+       <div class="main" style="width: 100%; height: 150px;">
+        <div class="logo" style="width: 15%; height: 170px; background-color: blue; float: left;">
+            <img src="assets/img/logo.png" alt="" style="float: right; padding-top: 50px;">
+        </div>
+        <div class="adress" style="width: 85%; height: 55px; background-color: rgb(27, 6, 124); float: right;">
+            <div class="add">
+            <p style="color: #fff;float: left; padding-left: 200px; font-weight: bold;"><i class="bi bi-geo-alt-fill"></i>&nbsp U16 Joke Plaza Bodija Ibadan. +2348067421633 | +2348144594389</p>
+            </div>
+            <div class="fol">
+            <p style="float: right; padding-right: 210px;font-size: 20px; color: #fff;">FOLLOW US</p>
+            </div>
+        </div>
+         <div style="width: 84.8%;float: right; height: 113px; background-color: #fff; border: 1px solid #0000; ">
+           <div class="menu" style="width:80%;  ">
+            <ul style="display: flex; float: right; padding-right: 40px; font-size: 17px; list-style: none;">
+                <li style="margin: 40px; text-decoration: none;"><a href="#" >Home</a></li>
+                <li style="margin: 40px; text-decoration: none;"><a href="#">About </a></li>
+                <li style="margin: 40px; text-decoration: none;"><a href="#">Our services</a></li>
+                <li style="margin: 40px; text-decoration: none;"><a href="#">Our training</a></li>
+                <li style="margin: 40px; text-decoration: none;"><a href="#">Blog</a></li>
+                <li style="margin: 40px; text-decoration: none;"><a href="#">Contact</a></li>
+                 <div style="padding-top: 25px;"><button class="btn" style="width: 120px; height:40px ; border-radius: 39px; "> <a href="" style="text-decoration: none; font-weight: bold;">Get Started</a></button></div>
+            </ul>
+           </div>
+        
+            </div>
+            </div>
+         </div>
+    </div>
+  
+    
+    <div class="ads" style="width: 100%; height: 100vh;background-image: url(assets/img/imagesss.jpeg) ;background-position: center; background-size: cover; background-repeat: no-repeat; ">
+        <div class="layer1">
+           
+           
+           
+        <div class="body2" style="padding-top: 250px;">
+             <div class="com" style="width: 20%; height: 25px; background-color: #fff; border-radius: 20px; padding-top: 30px; color: #fff; display: flex; margin-left: 120px;">
+                <p style="width: 30%;height: 25px; margin-left: 30px;margin-top: -20px;padding-top: 5px; font-size: 20px; background-color: blue; border-radius: 12px; text-align: center; font-weight: bold;">Comfort</p>
+                <p style="margin-top: -15px; padding-left: 20px; font-size:20px; font-weight: bold; color: black;">Developer</p>
+                </div>
+            <h1 style="color: #fff; padding-left: 130px; font-size: 70px;">Next Gen Web &<br> App Development</h1>
+            <p style="color: #fff; padding-left: 130px; font-size: 20px;">Transform  your digital presence with moderm and responsonsive websites and applications. Our developers <br> blend creativity with functionalities to ensure your brans stand out in digita crowds</p>
+            <div style="padding-left: 130px; padding-top: 15px;"><button class="bb" style="width: 130px; height: 45px; border-radius: 40px; border:none;"><a href="" style="color:red; text-decoration: none; font-weight: bold; font-size: 17px;">Get Started</a></button></div>
+        </div>
+    </div>
+    </div>
+    <div class="body3" style="margin: 40px;padding-top: 100px;width: 100%; height: 80vh;">
+  <div style="padding-left: 50px; width: 43%; height: 400px; float: left;margin-right: 20px;"><img src="assets/img/gettyimages-108226989-612x612.jpg" alt="ab" style="width: 80%; height: 80vh;"></div>
+    <div style="width: 50%; height: 400px;float: right;">
+    <div  style=" color:  #0099ff; text-transform: uppercase;font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size: 18px; ">About Us</div>
+    <h1 style="text-align: left;font-size: 45px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;">Creating Global Audience</h1>
+    <p style="text-align: justify; font-size: 20px;line-height:27px ;">From web design and development to digital marketing and branding, our team has the skills and expertise to bring your vision to life </p>
+<p style="text-align: justify; font-size: 20px; color: rgb(54, 52, 52); line-height: 37px;">We assist you in navigating the constantly evolving technical landscape and realizing the full potential of your company with our state-of-the-art solutions, knowledgeable advice, and unwavering pursuit of perfection.</p>
+    </div>
+    </div>
+    <div class="col" style="width:100%; height: 40vh;">
+        <div style="width: 50%; height: 40vh; background-image: url(assets/img/fe-vs-be-717x461.jpg);background-repeat: no-repeat; background-position: center; background-size: cover; float: left;">
+            <div class="layer2">
+            <p style="padding-top: 50px; padding-left: 130px; font-size: 20px; font-weight: bold; color: #fff;">Support Center 24/7</p>
+            <h3 style=" padding-left: 100px; color: #fff;font-family: Arial; font-size: 30px;">Feel Free To Contact Us For Additional <br>Info</h3>
+            <div style="padding-left: 130px; padding-top: 15px;"><button class="born" style="width: 130px; height: 45px; border-radius: 40px; border:none;"><a href="" style="color: blue; text-decoration: none; font-weight: bold; font-size: 17px;">Contact Us</a></button></div>
+    </div>
+           
+        </div>
+        <div class="war" style="width: 50%; height: 40vh; background-image: url(assets/img/istockphoto-1382319294-612x612.jpg);background-repeat: no-repeat; background-position: center; background-size: cover; float: right">
+            <div class="layer3">
+            
+              <p style="padding-top: 50px; padding-left: 80px; font-size: 20px; font-weight: bold; color: #fff; font-family: Arial, Helvetica, sans-serif;">Need Constant Update of your work?</p>
+            <h3  style=" padding-left: 80px; color: #fff;font-family:Arial, Helvetica, sans-serif; font-size: 40px;">Feel Free To use ticket</h3>
+            <div style="padding-left:100px;"><button class="win" style="width: 230px; height: 50px; border-radius: 40px; border:none;"><a href="" style="color: rgb(26, 26, 235); text-decoration: none; font-weight: bold; font-size: 17px;">Open Support Ticket</a></button></div>
+    </div>
+        </div>
+        </div>
+    </div>
+    <div class="Services" style="margin-top: 80px;align-items: center;">
+        <p style="text-align: center; color:  blue; font-size: 35px; font-family: Arial, Helvetica, sans-serif;">Our Services</p>
+        <h1 style="text-align: center; color: rgb(9, 9, 46); font-size: 50px;">Provide Creative Services For <br>            Your Business Growth</h1>
+    </div>
+        <div class="boxes" style="width: 100%; height:50vh; display: flex; padding-left: 80px; padding-top: 10px;">
+            
+                        <div class="box" style=" width: 18%; height: 40vh; margin: 12px;  font-family: Arial, Helvetica, sans-serif;"><span class="star" style="color: blue; font-size: 40px;padding-left: 32px;">&#9733; &#9733; &#9733; &#9733; </span><p style="font-size: 25px; font-family: Arial, Helvetica, sans-serif; ">Brand Promotion</p><p style="font-size: 18px; line-height: 24px; ">With our process of developing brand identities, which we have developed more than 10 years of professional expertise, we provide our clients recognizable brand experiences that capture Global attention.</p></div>
+                        <div class="box" style="width: 18%; height: 40vh; margin: 12px; font-family: Arial, Helvetica, sans-serif;"><p style="font-size: 25px; font-family: Arial, Helvetica, sans-serif; ">Creative UI/UX Design</p><p style="font-size: 18px; line-height: 24px; ">An engaging web design based on a user experience strategy that adapts to its surroundings and user behavior offers optimised UX/UI design and browsing experiences for all devices.</p></div>
+                         <div class="box"style="width: 18%; height: 40vh; margin: 12px; font-family: Arial, Helvetica, sans-serif;"><p style="font-size: 25px; font-family: Arial, Helvetica, sans-serif; ">Custom Website Design</p><p style="font-size: 18px; line-height: 24px; ">A custom-built platform may be best for your business’ website. Our award-winning web development company has the experience to craft any solution to power your digital strategy</p></div>
+                          <div class="box" style="width: 18%; height: 40vh;margin: 12PX; font-family: Arial, Helvetica, sans-serif;"><p style="font-size: 25px; font-family: Arial, Helvetica, sans-serif; ">Software Development.</p><p style="font-size: 18px; line-height: 24px; "> Our goal is to surpass your expectations and guarantee your pleasure over the entire development process by providing you with the best software solutions customized to fit your unique requirements.</p></div>
+                    
+                        </div>
+                    <div class="boxes" style="width: 100%; height:50vh; display: flex; padding-left: 80px; padding-top: 10px;">
+                        <div class="box" style="width: 18%; height: 40vh; margin: 12px;  font-family: Arial, Helvetica, sans-serif;"><p style="font-size: 25px; font-family: Arial, Helvetica, sans-serif;">Mobile APP Development</p><p style="font-size: 18px; line-height: 24px;">With our process of developing brand identities, which we have developed more than 10 years of professional expertise, we provide our clients recognizable brand experiences that capture Global attention.</p></div>
+                        <div class="box" style="width: 18%; height: 40vh; margin: 12px; font-family: Arial, Helvetica, sans-serif;"><p style="font-size: 25px; font-family: Arial, Helvetica, sans-serif; ">IT Consultation</p><p style="font-size: 18px; line-height: 24px;">An engaging web design based on a user experience strategy that adapts to its surroundings and user behavior offers optimised UX/UI design and browsing experiences for all devices.</p></div>
+                         <div class="box"style="width: 18%; height: 40vh; margin: 12px; font-family: Arial, Helvetica, sans-serif;"><p style="font-size: 25px; font-family: Arial, Helvetica, sans-serif; ">Customer Support</p><p style="font-size: 18px; line-height: 24px;">A custom-built platform may be best for your business’ website. Our award-winning web development company has the experience to craft any solution to power your digital strategy</p></div>
+                          <div class="box" style="width: 18%; height: 40vh;margin: 12PX; font-family: Arial, Helvetica, sans-serif;"><p style="font-size: 25px; font-family: Arial, Helvetica, sans-serif; ">Training</p><p style="font-size: 18px; line-height: 24px;"> Our goal is to surpass your expectations and guarantee your pleasure over the entire development process by providing you with the best software solutions customized to fit your unique requirements.</p></div>
+                    </div>
+          </div>
+          </div>
+          
+          <div class="mainbody" style="width: 100%; height: 60vh; background-color: rgb(236, 245, 242); margin-top: 150px;">
+<div class="our"> <h1 style="text-align: center; font-size: 50px; padding-top: 100px; color: #0c1114;">We Are Passionate About Our <br>Clients And Our Work.</h1></div>
+<div class="boxes3" style="width: 100%; height: 50vh; display: flex; padding-left: 80px;">
+    <div class="box" style="width: 25%; height: 35vh; background-color: #fff; margin: 12px;">
+        <div class="circle" style="width: 100px; height: 100px; border-radius: 50%; justify-content: center; align-items: center; border: 1px solid blue;">
+            <span class="heart" style="color: blue; font-size: 30px;padding-left: 35px;">&#10084;</span> <br>
+            <span class="number" style="color: black; font-size: 25px;padding-left: 30px; ">507</span>
+        </div>
+         <p style="font-size: 30px; font-family: Arial, Helvetica, sans-serif; color: #161a1dd7; padding-right:30px ;">Trusted Clients</p><p style="font-size: 22px; margin-top: -20px; color: #39393ae8;">We are trusted by over 500+ client Globally</p>
+    </div>
+    <div class="box" style="width: 25%; height: 35vh; background-color: #fff; margin: 12px;">
+         <div class="circle" style="width: 100px; height: 100px; border-radius: 50%; justify-content: center; align-items: center; border: 1px solid blue;">
+            <span class="star" style="color: blue; font-size: 40px;padding-left: 32px;">&#9733;</span> 
+            <span class="number" style="color: black; font-size: 25px;padding-left: 25px; margin-top: 40px;">3247</span>
+            </div>
+            <p style="font-size: 30px; padding-top: -30px; font-family: Arial, Helvetica, sans-serif; color: #161a1dd7;">Trained Student</p><p style="font-size: 22px;margin-top: -20px; line-height: 24px; color: #39393ae8;">1000+ Students training globally still <br>counting</p>
+        </div>
+    
+    <div class="box" style="width: 25%; height: 25vh; background-image: url(assets/img/istockphoto-1430393066-612x612.jpg);background-position: center;background-size: cover; margin: 12px;">
+        <div class="layer4">
+        <p style="color: #fff; font-size: 30px; padding-left:30px; margin-top: -20px; font-weight: bold;">2725+ </p><p style="color: #fff; font-size: 25px; margin-top: -60px; padding-left:30px;"><br>Unique <br> Solution <br>Build</p>
+    </div>
+    </div>
+</div>
+</div>
+</div>
+                 <div class="body4" style="width: 100%; height: 100vh; padding-top: 150px; margin-top: 40px;">
+               
+                 <div class="what" style="width: 100%; height: 100vh; background-image: url(assets/img/istockphoto-1341347262-612x612.jpg); background-position: center; background-repeat: no-repeat; background-size: cover;">
+</div>
+ </div>
+   <div style="width: 100%; height: 600px; margin-top: 100px;">
+    <div style="width: 43%; height: 500px;  float: left;">
+        <div  style=" text-align: left;padding-left: 90px; color: black; text-transform: uppercase;font-family: Arial, Helvetica, sans-serif; font-size: 18px; "><h1>Planning Approach</h1></div>
+    <p style="text-align: left; font-size: 20px; padding-left: 90px; line-height: 25px;">Our planning approach is not just a process; it's a journey, guided by collaboration, <br>innovation, and the relentless pursuit of a digital experience that resonates <br> Our process unfolds in strategic stages:</p>
+<div style="line-height: 50px; margin-left: 70px; font-size: 16px;">
+    <ul>
+        <li>Understanding Your Vision</li>
+        <li>Blueprinting with Wireframes</li>
+        <li>Design Elevation</li>
+        <li>Tech Foundations</li>
+        <li>Client Collaboration Loop</li>
+        <li>Quality Assurance Assurance</li>
+        <li>Performance Tracking and Evolution</li>
+    </ul>
+</div>
+    </div>
+
+    <div style=" width: 30%; height: 500px; background-image: url(assets/img/Sales-thumb.png);background-repeat: no-repeat; background-size: cover; background-position: center; float: right;margin-right: 100px;"></div>
+    <div class="box" style="width: 35%; height: 60px; background-color: #1738f3; margin-left: 930px; border-radius: 20px;" >
+        <div style="width: 50%; float: left;">
+             <p style="margin-top:-60px;  color: #fff; font-weight: bold;">Sales </p> 
+        <p style="margin-top: -10px; color: #fff; font-weight: bold; font-size: 25px;">$31,092</p><br>
+    <p style="margin-top: -30px; color: #fff;margin-right: -20px;">4.2%from last year</p>
+</div>
+  <div style="width: 50%; float: right;">
+             <p style="margin-top:-60px;  color: #fff; font-weight: bold;">Marketing </p> 
+        <p style="margin-top: -10px; color: #fff; font-weight: bold; font-size: 25px;">$29,128</p><br>
+    <p style="margin-top: -30px; color: #fff;margin-right: -20px;">2.1% from last year</p>
+
+</div>
+    </div>
+    <div class="dollar" style="width: 100%; height: 40vh; background-color: #1738f3; margin-top: 60px; display: flex;">
+        <div style="height:30vh; margin: 70px ; padding-left: 80px;" >
+            <h1 style="color: #fff; font-size: 60px; text-align: center;">250 +</h1>
+            <p style="color: #fff; font-size: 19px; margin-top: -20px;">EXPERIENCED DESIGNERS</p>
+        </div>
+         <div style="height:30vh; margin: 70px ; padding-left: 80px;" >
+            <h1 style="color: #fff; font-size: 60px; text-align: center;">2k+</h1>
+            <p style="color: #fff; font-size: 19px; margin-top: -20px;">SATISFIED CUSTOMERS</p>
+
+        </div>
+         <div style="height:30vh; margin: 70px ; padding-left: 80px;" >
+            <h1 style="color: #fff; font-size: 60px; text-align: center;">2450 +</h1>
+            <p style="color: #fff; font-size: 19px; margin-top: -20px;">PROJECT COMPLETED</p>
+
+        </div>
+    </div>
+     
+    
+    
+    <div style="margin-top: 80px;">
+       <h1 style="text-align: center; font-size: 50px; color: #0c1114; padding-top: 120px;">What Our client are saying</h1></div>
+
+
+<div class="hard" style="width: 100%; height: 100vh; display: flex;">
+    
+    <div class="hard" style="width: 100%; height: 50vh; display: flex;">
+        <div class="box" style="height: 30vh; width: 40%; float: left; margin: 20px;">
+           <img src="assets/img/Gemini_Generated_Image_3tmms33tmms33tmm.png" alt="" style="width: 150px; height: 150px; float: left;">
+           <img src="assets/img/Gemini_Generated_Image_kby8lzkby8lzkby8.png" alt="" style="width: 50px; height: 50px; float: right;">
+           <div style="float: right;   line-height: 25px; margin-right: 100px; font-family: Arial,">
+             <p style="color: #0c1114; font-size: 22px; margin-top: -42px; ">Sola Akinbada</p><br>
+             <p style="color: #1738f3; margin-top: -50px; font-size: 17px;">Tapex Global innovation</p>
+             <p style="font-size: 18px; color: #232324;">the teams cretivity, attention to detail and<br>proessionalism truly exceeded my <br>expectations. they Transformed my vague ideals <br>
+             into a stuninig and user-riendly website. my<br> online presence has never looked better. and i <br> hightly Recommened their services to any one <br> in neded of top-notch web design</p>
+           
+             </div>
+        </div>
+       
+       
+
+   <div class="box" style="height: 30vh; width: 40%; float: left; margin: 20px;">
+           <img src="assets/img/Gemini_Generated_Image_nmqcg9nmqcg9nmqc-removebg-preview.png" alt="" style="width: 150px; height: 150px; float: left;">
+           <img src="assets/img/Gemini_Generated_Image_nyv3h5nyv3h5nyv3.png" alt="" style="width: 50px; height: 50px; float: right;">
+           <div style="float: right;   line-height: 25px; margin-right: 100px; font-family: Arial,">
+             <p style="color: #0c1114; font-size: 22px; margin-top: -42px; ">Sola Akinbada</p><br>
+             <p style="color: #1738f3; margin-top: -50px; font-size: 17px;">Tapex Global innovation</p>
+             <p style="font-size: 18px; color: #232324;">the teams cretivity, attention to detail and<br>proessionalism truly exceeded my <br>expectations. they Transformed my vague ideals <br>
+             into a stuninig and user-riendly website. my<br> online presence has never looked better. and i <br> hightly Recommened their services to any one <br> in neded of top-notch web design</p>
+           
+             </div>
+        </div>
+
+    </div>
+    </div>
+
+
+
+
+
+    <div style="margin-top: 80px; background-color: rgb(217, 236, 236); width: 100%; height: 40vh;">
+       <h1 style="text-align: center; font-size: 50px; color: #0c1114; padding-top: 120px;">Recent Blog Post</h1>
+
+    </div>
+   
+<div class="footer" style="width: 100%; height: 60vh; background-color: #020318;">
+    <div style="display: flex;margin-left: 100px; padding-top: 70px; ">
+    <div class="first" style=" width: 20%; color: #fff;">
+        <ul style="font-size: 21px;">
+       <li><img src="assets/img/logo.png" alt=""></li>
+       <li>Say Hello!</li>
+       <li>Discover our app</li>
+        </ul>
+    </div>
+    <div class="second" style="width: 35%; font-size: 18px; line-height: 32px; color: #fff;">
+        <ul>
+            <li><h3>links</h3></li>
+            <li><a href="#" >Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Services</a></li>
+            <li><a href="#">Our Training</a></li>
+            <li><a href="#">Contact</a></li>
+
+        </ul>
+    </div>
+    <div class="third" style="width: 25%;color: #fff; ">
+        <ul>
+            <li><h3>Other Link</h3></li>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Services</a></li>
+            <li><a href="#">Our Training</a></li>
+            <li><a href="#">Contact</a></li>
+
+        </ul>
+    </div>
+    <div class="last" style="width: 40%; color: #fff;">
+        <ul>
+            <li>+2348067421633 | +2348144594389 <br>info@comfortdevelopers.com  <br> <br>U16 Joke Plaza Bodija Ibadan</li>
+        </ul>
+    </div>
+    </div>
+    <div class="op" style="width: 100%;">
+    <div class="fot" style="width: 100%; ; background-color: rgb(24, 25, 26); margin: 86px;">
+        <p style="float: left; font-size: 19px;padding-left: 20px; color: #fff;">Copyright © 2016 All Rights Reserved</p>
+        <ul style="float: right;display: flex; padding-right: 400px; font-size:19px; color: #fff;">
+            <li style="list-style: none;"><a href="" style="color: #fff; margin: 25px; text-decoration: none;">Terms of use</a></li>
+            <li style="list-style: none;"><a href="" style="color: #fff; text-decoration: none;">privacy policy</a></li>
+        
+        </ul>
+   
+    </div>
+
+</div>
+    
+</div>
+</div>
+
+</body>
+</html>

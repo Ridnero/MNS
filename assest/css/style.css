@@ -1,0 +1,103 @@
+.boxes{
+    margin-top: 40px;
+    
+}
+ .box{
+    box-shadow: 12px ;
+    padding-top: 80px;
+    padding-left: 40px;
+   box-shadow: 0 0 2px rgba(0, 0, 0, 0.9);
+   
+   overflow: hidden;
+}
+ .boxes .box:hover{
+    background-color: blue;
+    color: antiquewhite;
+    transition: 1s ease-in-out;
+
+}
+
+.menu li a{
+    text-decoration: none;
+    color: black;
+}
+.menu li a:hover{
+    color: blue;
+}
+
+.menu .btn:hover{
+    background-color: #d64646;
+    color: #d64646;
+    transition: 1s;
+}
+.body2 .bb:hover{
+    background-color: blue;
+    transition: 1s;
+}
+.col .born:hover{
+background-color: black;
+color: blue;
+    transition: 1s;
+}
+.war .win:hover{
+    background-color: black;
+    transition: 1s ease-out;
+}
+.second ul li{
+    list-style: none;
+}
+.second ul li a:hover{
+    color: blue;
+    transition: 1s;
+}
+.second ul li a{
+    color: #f0f0f0;
+    text-decoration: none;
+}
+.third ul li{
+    list-style: none;
+    font-size: 18px;
+    line-height: 32px;
+    
+}
+.third ul li a{
+    text-decoration: none;
+    color: #f0f0f0;
+}
+.third ul li a:hover{
+     color: blue;
+    transition: 1s;
+}
+.first ul li{
+    list-style: none;
+    line-height:52px ;
+}
+.last ul li{
+    list-style: none;
+    line-height: 32px;
+    font-size: 17px;
+}
+.op ul li a:hover{
+    color: blue;
+}
+
+.startplans .box{
+    border: 2px solid transparent;
+   box-shadow: 0 0 3px rgba(0, 0, 0, 0.9);
+    
+}
+.startplan .box:hover{
+    border-color: blue;
+    transition: 1s ease-in-out;
+    }
+    .hard .box{
+    border: 6px solid transparent;
+    box-shadow: 0 0 1px rgba(0, 0, 0, 0.9);
+    
+   
+
+}
+.hard .box:hover{
+    border-top-color: blue;
+    border-right-color: blue;
+}
